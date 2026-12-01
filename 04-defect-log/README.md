@@ -13,6 +13,8 @@ Folder ini digunakan untuk menyimpan dokumentasi kesalahan (defect) yang ditemuk
 Defect BUG-01 telah diperbaiki. Bukti sebelum perbaikan disimpan pada folder `03-evidence/EV-BUG-01.jpeg`, sedangkan bukti pengujian ulang disimpan pada `03-evidence/EV-REG-01.jpeg`.
 
 
+
+**KODE DEFECT **
 Sebelum Perbaikan - Grafik tidak muncul
 
 {{-- Grafik Status --}}
@@ -41,7 +43,7 @@ Sebelum Perbaikan - Grafik tidak muncul
 
 
 
-Sesudah Perbaikan 
+**Sesudah Perbaikan**
 {{-- Grafik Status --}}
 <div class="card border-0 shadow-sm mb-4">
     <div class="card-header bg-dark text-white">
